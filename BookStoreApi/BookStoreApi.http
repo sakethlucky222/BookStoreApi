@@ -1,0 +1,31 @@
+@BookStoreApi_HostAddress = https://localhost:5001
+
+### Books CRUD
+GET {{BookStoreApi_HostAddress}}/api/books
+
+###
+GET {{BookStoreApi_HostAddress}}/api/books/1
+
+###
+POST {{BookStoreApi_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Refactoring",
+  "author": "Martin Fowler",
+  "price": 42.5
+}
+
+###
+PUT {{BookStoreApi_HostAddress}}/api/books/1
+Content-Type: application/json
+
+{
+  "bookId": 1,
+  "title": "Refactoring (2nd Edition)",
+  "author": "Martin Fowler",
+  "price": 48.0
+}
+
+###
+DELETE {{BookStoreApi_HostAddress}}/api/books/1
